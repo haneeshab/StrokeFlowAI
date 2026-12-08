@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+mlflow
+pulp
+fastapi
+uvicorn
+gradio
+pydantic-settings

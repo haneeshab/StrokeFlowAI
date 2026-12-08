@@ -1,0 +1,35 @@
+services:
+  api-development:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    env_file: .env.development
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  api-staging:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    env_file: .env.staging
+    ports:
+      - "8001:8001"
+    restart: unless-stopped
+
+  api-production:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    env_file: .env.production
+    ports:
+      - "8002:8002"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "7860:7860"
+    restart: unless-stopped
